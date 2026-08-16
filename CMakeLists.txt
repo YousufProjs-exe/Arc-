@@ -17,8 +17,8 @@ find_package(Qt6 REQUIRED COMPONENTS
 
 add_executable(Arc
     src/main.cpp
-    src/BrowserWindow.h
-    src/BrowserWindow.cpp
+    src/browser/BrowserWindow.h
+    src/browser/BrowserWindow.cpp
     resources/resources.qrc
 )
 

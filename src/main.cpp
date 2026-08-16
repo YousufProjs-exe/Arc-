@@ -1,7 +1,7 @@
 
 #include <QApplication>
 
-#include "BrowserWindow.h"
+#include "browser/BrowserWindow.h"
 
 int main(int argc, char *argv[])
 {
